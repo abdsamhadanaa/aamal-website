@@ -706,3 +706,6 @@ body.bf, body.v3 { --max: 1340px; --gutter: 30px; }
 .recog__grid span:not(.recog__logo){font-size:12px}
 .recog__grid li:last-child:nth-child(odd){grid-column:span 2}
 }
+/* Home partners: 6 logos in one row */
+@media (min-width: 1101px) { .partners .partners__grid--bf { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.partners__grid--bf img[src*="logo-cronos"] { max-height: 48px; }
