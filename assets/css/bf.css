@@ -709,3 +709,8 @@ body.bf, body.v3 { --max: 1340px; --gutter: 30px; }
 /* Home partners: 6 logos in one row */
 @media (min-width: 1101px) { .partners .partners__grid--bf { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .partners__grid--bf img[src*="logo-cronos"] { max-height: 48px; }
+/* Founder signature */
+.leader__sign{display:flex;flex-direction:column;gap:2px;margin-top:6px;padding-left:21px}
+.leader__sign-name{font-family:'Allura',cursive;font-size:44px;line-height:1.1;color:#fff}
+.leader__sign-role{font-size:14px;letter-spacing:.04em;color:#B9C4BF}
+#overview{padding-top:clamp(40px,6vw,72px)}
