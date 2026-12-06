@@ -712,3 +712,8 @@ body.bf, body.v3 { --max: 1340px; --gutter: 30px; }
 /* Founder name under CEO message */
 .leader__text .leader__sign{margin:4px 0 0;padding-left:21px;font-family:var(--font-display);font-weight:600;font-size:20px;color:#fff}
 #overview{padding-top:clamp(40px,6vw,72px)}
+
+/* SDG commitments in Sustainability hero */
+.sdg-list{list-style:none;margin:4px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sdg-list li{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:#fff;border:1px solid #e3ebe6;font-size:13px;font-weight:600;color:#1d2a24;line-height:1.2}
+.sdg-list b{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 6px;border-radius:999px;background:var(--sdg);color:#fff;font-size:13px}
