@@ -669,6 +669,12 @@ document.querySelectorAll('[data-fade]').forEach((box) => {
       } else if (rest === 3 && i === full) c.classList.add('gs-wide');
       else if (rest === 2 || rest === 1) c.classList.add(rest === 1 ? 'gs-full' : 'gs-wide');
     });
+    /* one card left over: last block becomes 2 wide + 4 small instead of a stretched full-width card */
+    if (!g.hasAttribute('data-manual') && rest === 1 && full >= 5) {
+      var a = cards[full - 5], z = cards[n - 1];
+      a.classList.remove('gs-big', 'gs-big--r'); a.classList.add('gs-wide');
+      z.classList.remove('gs-full'); z.classList.add('gs-wide');
+    }
     var first = 10;
     if (n <= first) return;
     cards.forEach(function (c, i) { if (i >= first) c.classList.add('is-hidden'); });
